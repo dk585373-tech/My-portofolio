@@ -1,0 +1,37 @@
+*{
+    margin: 1%;
+    padding: 0%;
+    background-color:wheat;
+}
+
+h1{
+    text-align: center;
+    
+}
+h2{
+    text-align: center;
+}
+#About h2{
+    background-color: aquamarine;
+}
+#Skill h2{
+    background-color: aquamarine;
+}
+#Project h2{
+    background-color: aquamarine;
+}
+#Strengths h2{
+    background-color: aquamarine;
+}
+#Objective h2{
+    background-color: aquamarine;
+}
+#Contact h2{
+    background-color: aquamarine;
+}
+
+
+footer{
+    text-align: center;
+    background-color:rgb(202, 11, 11);
+}
